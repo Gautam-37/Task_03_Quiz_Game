@@ -79,4 +79,4 @@ This project is part of my internship at SkillCraft Technology.
 
 LinkedIn: (GAUTAM KUMAR)https://www.linkedin.com/in/gautam-kumar-242426328/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B2Ie2d3aTShufZAnsjQg4IQ%3D%3D
 
-GitHub: Gautam-37
+GitHub: (Gautam-37)https://github.com/Gautam-37
